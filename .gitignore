@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw assessment datasets
+data/*.csv
+
+# Trained model binaries
+outputs/models/
+*.joblib
+*.pkl
+
+# Temporary Office files
+~$*
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.pdf

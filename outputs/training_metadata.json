@@ -1,0 +1,19 @@
+{
+    "selected_model": "Extra Trees",
+    "validation_start": "2025-01-22",
+    "training_records": 3331,
+    "validation_records": 977,
+    "final_training_records": 4308,
+    "validation_mae": 135.45593175984044,
+    "features": [
+        "pickup",
+        "delivery",
+        "equipment",
+        "distance",
+        "weight",
+        "month",
+        "day",
+        "dayofweek",
+        "log_distance"
+    ]
+}
